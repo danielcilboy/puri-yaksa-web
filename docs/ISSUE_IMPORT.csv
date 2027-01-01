@@ -1,0 +1,9 @@
+title,body,labels,story_points,sprint,status
+"PYK-1 Login peran dan validasi akun","Sebagai admin/kasir saya dapat masuk dengan akun demo. Acceptance: akun valid masuk; invalid ditolak; menu mengikuti role.","enhancement,priority: high",3,"Sprint 1","Done"
+"PYK-2 Pencatatan kas masuk dan keluar","Sebagai kasir saya dapat mencatat transaksi. Acceptance: tanggal kategori keterangan jenis dan nominal diproses; nominal positif.","enhancement,priority: high",5,"Sprint 1","Done"
+"PYK-3 Saldo berjalan","Sebagai pengguna saya dapat melihat saldo berjalan. Acceptance: saldo header dan setiap baris diperbarui.","enhancement,priority: high",5,"Sprint 1","Done"
+"PYK-4 Pengelolaan kategori","Sebagai admin saya dapat mengelola kategori. Acceptance: kategori baru tersimpan; duplikat dan kosong ditolak.","enhancement,priority: medium",3,"Sprint 1","Done"
+"PYK-5 Laporan berdasarkan periode","Sebagai pengguna saya dapat membuat laporan periode. Acceptance: filter mengubah daftar dan ringkasan.","enhancement,priority: high",5,"Sprint 2","Done"
+"PYK-6 Cadangan dan pemulihan data","Sebagai admin saya dapat mencadangkan dan memulihkan data. Acceptance: validasi JSON dan restore berhasil.","enhancement,priority: high",3,"Sprint 2","Done"
+"PYK-7 Log perubahan","Sebagai admin saya dapat melihat log perubahan. Acceptance: setiap tindakan dicatat dengan waktu dan pengguna.","enhancement,priority: medium",3,"Sprint 2","Done"
+"PYK-8 Cetak laporan dan pilihan tema","Sebagai pengguna saya dapat mencetak laporan dan memilih tema. Acceptance: print tersedia dan tema bertahan.","enhancement,priority: medium",3,"Sprint 2","Done"
